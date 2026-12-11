@@ -1,12 +1,8 @@
 {
-  "run_at": "2026-12-11 08:11",
-  "ok": false,
-  "failed_parts": [
-    "뉴스"
-  ],
-  "problems": [
-    "[텅스텐 분말] (en) Almonty: 실패 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Almonty%20%28%22export%20control%22%20OR%20%22export%20ban%22%20OR%20%22export%20restriction%22%20OR%20tariff%20OR%20sanction%20OR%20embargo%20OR%20shortage%20OR%20%22supply%20disruption%22%20OR%20%22supply%20chain%22%20OR%20%22lead%20time%22%20OR%20discontinued%20OR%20%22price%20increase%22%29&hl=en-US&gl=US&ceid=US%3Aen"
-  ],
+  "run_at": "2026-12-12 08:01",
+  "ok": true,
+  "failed_parts": [],
+  "problems": [],
   "summary": {
     "뉴스": [
       "[Cr 커넥터] (en) MIL-DTL-83513 (단독 검색): 10건",
@@ -14,16 +10,16 @@
       "[Cr 커넥터] (en) aerospace connector: 0건",
       "[Cr 커넥터] (en) connector lead time: 0건",
       "[Cr 커넥터] (ko) 마이크로D 커넥터: 0건",
-      "→ 새로 추가 12건 (전체 1221건) · 제목으로 걸러냄: 품목 키워드 없음 269건, 시장 보고서·광고 4건"
+      "→ 새로 추가 20건 (전체 1241건) · 제목으로 걸러냄: 품목 키워드 없음 266건, 시장 보고서·광고 4건"
     ],
     "가격": [
-      "[텅스텐 분말] 텅스텐 APT 717일치 (최근 2026-12-09: 84,652.35 USD/mt)",
-      "[알루미늄] 알루미늄 LME 746일치 (최근 2026-12-09: 2,980.00 USD/ton)",
+      "[텅스텐 분말] 텅스텐 APT 718일치 (최근 2026-12-10: 84,679.40 USD/mt)",
+      "[알루미늄] 알루미늄 LME 747일치 (최근 2026-12-10: 3,080.00 USD/ton)",
       "[Cr 커넥터] 가격 지표 없음 → 건너뜀",
-      "→ 저장 1463행"
+      "→ 저장 1465행"
     ],
     "공고": [
-      "→ 전체 119건 (당사 품목 관련 4건)"
+      "→ 전체 120건 (당사 품목 관련 4건)"
     ]
   }
 }
