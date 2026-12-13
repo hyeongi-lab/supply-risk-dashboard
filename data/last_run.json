@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-13 07:58",
+  "run_at": "2026-12-14 07:59",
   "ok": true,
   "failed_parts": [],
   "problems": [],
   "summary": {
     "뉴스": [
       "[Cr 커넥터] (en) MIL-DTL-83513 (단독 검색): 10건",
-      "[Cr 커넥터] (en) defense connector: 2건",
+      "[Cr 커넥터] (en) defense connector: 3건",
       "[Cr 커넥터] (en) aerospace connector: 0건",
       "[Cr 커넥터] (en) connector lead time: 0건",
       "[Cr 커넥터] (ko) 마이크로D 커넥터: 0건",
-      "→ 새로 추가 14건 (전체 1255건) · 제목으로 걸러냄: 품목 키워드 없음 266건, 시장 보고서·광고 4건"
+      "→ 새로 추가 19건 (전체 1274건) · 제목으로 걸러냄: 품목 키워드 없음 276건, 시장 보고서·광고 4건"
     ],
     "가격": [
       "[텅스텐 분말] 텅스텐 APT 718일치 (최근 2026-12-10: 84,679.40 USD/mt)",
