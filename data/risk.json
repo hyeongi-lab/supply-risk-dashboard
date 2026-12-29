@@ -9,14 +9,14 @@
     "action": "현재 재고 일수를 확인하고, 리드타임을 고려해 1분기 소요분 선발주와 알몬티(상동) 등 대체 공급선 견적을 이번 주 안에 받으세요.",
     "price": {
       "series": "텅스텐 APT",
-      "date": "2026-12-25",
-      "price": 80849.19,
+      "date": "2026-12-28",
+      "price": 80801.35,
       "unit": "USD/mt",
-      "change_1w": -0.0407
+      "change_1w": -0.0239
     },
     "lead_time_months": 4.0,
     "method": "AI (Claude 대화 판단·수동 (2026-11-15 3차: 부품 제조사명 단독 검색 반영, API 연결 전))",
-    "assessed_at": "2026-12-28 10:59",
+    "assessed_at": "2026-12-29 13:09",
     "rule_level": 0,
     "rule_level_name": "관심",
     "rule_reasons": [
@@ -47,7 +47,7 @@
     },
     "lead_time_months": null,
     "method": "AI (Claude 대화 판단·수동 (2026-11-15 3차: 부품 제조사명 단독 검색 반영, API 연결 전))",
-    "assessed_at": "2026-12-28 10:59",
+    "assessed_at": "2026-12-29 13:09",
     "rule_level": 0,
     "rule_level_name": "관심",
     "rule_reasons": [
@@ -71,7 +71,7 @@
     "price": {},
     "lead_time_months": null,
     "method": "AI (Claude 대화 판단·수동 (2026-11-15 3차: 부품 제조사명 단독 검색 반영, API 연결 전))",
-    "assessed_at": "2026-12-28 10:59",
+    "assessed_at": "2026-12-29 13:09",
     "rule_level": 0,
     "rule_level_name": "관심",
     "rule_reasons": [
