@@ -1,8 +1,14 @@
 {
-  "run_at": "2026-12-29 13:09",
-  "ok": true,
-  "failed_parts": [],
-  "problems": [],
+  "run_at": "2026-12-30 11:30",
+  "ok": false,
+  "failed_parts": [
+    "뉴스",
+    "공고"
+  ],
+  "problems": [
+    "[텅스텐 분말] (zh) 钨: 실패 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E9%92%A8%20%28%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%20OR%20%E5%87%BA%E5%8F%A3%E7%A6%81%E4%BB%A4%20OR%20%E5%87%BA%E5%8F%A3%E9%99%90%E5%88%B6%20OR%20%E5%85%B3%E7%A8%8E%20OR%20%E5%88%B6%E8%A3%81%20OR%20%E7%9F%AD%E7%BC%BA%20OR%20%E6%96%AD%E4%BE%9B%20OR%20%E4%BE%9B%E5%BA%94%E4%B8%AD%E6%96%AD%20OR%20%E6%B6%A8%E4%BB%B7%29&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
+    "중국 상무부: 실패 ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+  ],
   "summary": {
     "뉴스": [
       "[Cr 커넥터] (en) MIL-DTL-83513 (단독 검색): 10건",
@@ -10,13 +16,13 @@
       "[Cr 커넥터] (en) aerospace connector: 0건",
       "[Cr 커넥터] (en) connector lead time: 0건",
       "[Cr 커넥터] (ko) 마이크로D 커넥터: 0건",
-      "→ 새로 추가 6건 (전체 1440건) · 제목으로 걸러냄: 품목 키워드 없음 275건, 시장 보고서·광고 3건"
+      "→ 새로 추가 18건 (전체 1458건) · 제목으로 걸러냄: 품목 키워드 없음 269건, 시장 보고서·광고 3건"
     ],
     "가격": [
-      "[텅스텐 분말] 텅스텐 APT 730일치 (최근 2026-12-28: 80,801.35 USD/mt)",
-      "[알루미늄] 알루미늄 LME 757일치 (최근 2026-12-24: 2,657.00 USD/ton)",
+      "[텅스텐 분말] 텅스텐 APT 731일치 (최근 2026-12-29: 80,928.27 USD/mt)",
+      "[알루미늄] 알루미늄 LME 758일치 (최근 2026-12-29: 2,560.00 USD/ton)",
       "[Cr 커넥터] 가격 지표 없음 → 건너뜀",
-      "→ 저장 1487행"
+      "→ 저장 1489행"
     ],
     "공고": [
       "→ 전체 136건 (당사 품목 관련 4건)"
